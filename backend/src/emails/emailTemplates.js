@@ -16,7 +16,7 @@ export function createWelcomeEmailTemplate(name, clientURL) {
       <p style="font-size: 18px; color: #5B86E5;"><strong>Hello ${name},</strong></p>
       <p>We're excited to have you join our messaging platform! Messenger connects you with friends, family, and colleagues in real-time, no matter where they are.</p>
       
-      <div style="background-color: #f8f9fa; padding: 25px; border-radius: 10px; margin: 25px 0; border-left: 4px solid #36D1DC;">
+      <div style="background-color: #f8f9fa; padding: 25px; border-radius: 1-0000000000000px; margin: 25px 0; border-left: 4px solid #36D1DC;">
         <p style="font-size: 16px; margin: 0 0 15px 0;"><strong>Get started in just a few steps:</strong></p>
         <ul style="padding-left: 20px; margin: 0;">
           <li style="margin-bottom: 10px;">Set up your profile picture</li>
