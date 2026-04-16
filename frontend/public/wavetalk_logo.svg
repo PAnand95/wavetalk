@@ -1,0 +1,26 @@
+<svg width="260" height="200" viewBox="0 0 260 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradWave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00c6ff"/>
+      <stop offset="100%" stop-color="#0072ff"/>
+    </linearGradient>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="30" y="30" rx="25" ry="25" width="200" height="100" fill="url(#gradWave)" />
+  <polygon points="80,130 110,130 90,160" fill="#0072ff"/>
+
+  <path d="M60 80 Q80 50 100 80 T140 80 T180 80" stroke="#ffffff" stroke-width="4" fill="none" filter="url(#softGlow)" />
+  <path d="M60 95 Q80 65 100 95 T140 95 T180 95" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.7"/>
+
+  <text x="130" y="185" text-anchor="middle" font-size="28" font-family="Segoe UI, sans-serif" fill="#0072ff" font-weight="600">
+    Wavetalk
+  </text>
+</svg>
